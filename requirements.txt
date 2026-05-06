@@ -1,0 +1,11 @@
+langchain-core
+langchain-openai
+python-dotenv
+langgraph
+pydantic
+ddgs
+langchain-community
+arxiv
+pymupdf
+wikipedia
+langchain
